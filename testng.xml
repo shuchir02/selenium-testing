@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="testSuite">
+<test name="First-Test">
+<classes>
+<class name="com.cognizant.SELENIUMTESTING.Login1" />
+</classes>
+</test>
+<test name="Second-Test">
+<classes>
+<class name="com.cognizant.SELENIUMTESTING.Login2" />
+</classes>
+</test>
+</suite>
+ 
